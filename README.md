@@ -58,7 +58,7 @@ python titanic_eda.py
 
 ## 🔗 Kaggle Notebook
 
-[View the published notebook here](#) <!-- add your Kaggle notebook link -->
+[View the published notebook here](https://www.kaggle.com/code/aizensama609/titanic-exploratory-data-analysis-eda)
 
 ## 👤 Author
 
